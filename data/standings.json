@@ -1,86 +1,86 @@
 {
-  "current_gw": 11,
-  "last_updated": "2026-11-30 09:08:49",
+  "current_gw": 12,
+  "last_updated": "2026-11-30 22:28:25",
   "teams": [
     {
       "name": "The Masterminds",
-      "played": 11,
-      "won": 8,
+      "played": 12,
+      "won": 9,
       "draw": 0,
       "lost": 3,
-      "matchPts": 24,
+      "matchPts": 27,
       "chipBonus": 0,
-      "total": 24
+      "total": 27
     },
     {
       "name": "الزرازير",
-      "played": 11,
+      "played": 12,
       "won": 7,
       "draw": 0,
-      "lost": 4,
+      "lost": 5,
       "matchPts": 21,
       "chipBonus": 0,
       "total": 21
     },
     {
       "name": "الاوديسي",
-      "played": 11,
+      "played": 12,
       "won": 7,
       "draw": 0,
-      "lost": 4,
+      "lost": 5,
       "matchPts": 21,
       "chipBonus": 0,
       "total": 21
     },
     {
       "name": "The Pharaohs",
-      "played": 11,
+      "played": 12,
       "won": 6,
       "draw": 0,
-      "lost": 5,
+      "lost": 6,
       "matchPts": 18,
       "chipBonus": 0,
       "total": 18
     },
     {
-      "name": "Royal Authority",
-      "played": 11,
+      "name": "Black Tech",
+      "played": 12,
       "won": 5,
       "draw": 0,
-      "lost": 6,
+      "lost": 7,
       "matchPts": 15,
       "chipBonus": 0,
       "total": 15
     },
     {
-      "name": "Black Tech",
-      "played": 11,
-      "won": 4,
+      "name": "Royal Authority",
+      "played": 12,
+      "won": 5,
       "draw": 0,
       "lost": 7,
-      "matchPts": 12,
+      "matchPts": 15,
       "chipBonus": 0,
-      "total": 12
+      "total": 15
     },
     {
       "name": "Boys",
-      "played": 11,
-      "won": 4,
+      "played": 12,
+      "won": 5,
       "draw": 0,
       "lost": 7,
-      "matchPts": 12,
+      "matchPts": 15,
       "chipBonus": 0,
-      "total": 12
+      "total": 15
     },
     {
       "name": "Falcons",
-      "played": 11,
-      "won": 3,
+      "played": 12,
+      "won": 4,
       "draw": 0,
       "lost": 8,
-      "matchPts": 9,
+      "matchPts": 12,
       "chipBonus": 0,
-      "total": 9
+      "total": 12
     }
   ]
 }
