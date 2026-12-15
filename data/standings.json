@@ -1,86 +1,86 @@
 {
-  "current_gw": 14,
-  "last_updated": "2026-12-14 17:00:40",
+  "current_gw": 15,
+  "last_updated": "2026-12-15 13:14:56",
   "teams": [
     {
       "name": "The Masterminds",
-      "played": 14,
+      "played": 15,
       "won": 10,
       "draw": 0,
-      "lost": 4,
+      "lost": 5,
       "matchPts": 30,
       "chipBonus": 0,
       "total": 30
     },
     {
-      "name": "الاوديسي",
-      "played": 14,
+      "name": "The Pharaohs",
+      "played": 15,
       "won": 8,
       "draw": 0,
-      "lost": 6,
+      "lost": 7,
       "matchPts": 24,
       "chipBonus": 0,
       "total": 24
     },
     {
-      "name": "The Pharaohs",
-      "played": 14,
-      "won": 7,
-      "draw": 0,
-      "lost": 7,
-      "matchPts": 21,
-      "chipBonus": 0,
-      "total": 21
-    },
-    {
       "name": "Royal Authority",
-      "played": 14,
-      "won": 7,
+      "played": 15,
+      "won": 8,
       "draw": 0,
       "lost": 7,
-      "matchPts": 21,
+      "matchPts": 24,
       "chipBonus": 0,
-      "total": 21
+      "total": 24
     },
     {
       "name": "الزرازير",
-      "played": 14,
-      "won": 7,
+      "played": 15,
+      "won": 8,
       "draw": 0,
       "lost": 7,
-      "matchPts": 21,
+      "matchPts": 24,
       "chipBonus": 0,
-      "total": 21
+      "total": 24
+    },
+    {
+      "name": "الاوديسي",
+      "played": 15,
+      "won": 8,
+      "draw": 0,
+      "lost": 7,
+      "matchPts": 24,
+      "chipBonus": 0,
+      "total": 24
+    },
+    {
+      "name": "Black Tech",
+      "played": 15,
+      "won": 6,
+      "draw": 0,
+      "lost": 9,
+      "matchPts": 18,
+      "chipBonus": 0,
+      "total": 18
     },
     {
       "name": "Falcons",
-      "played": 14,
+      "played": 15,
       "won": 6,
       "draw": 0,
-      "lost": 8,
+      "lost": 9,
       "matchPts": 18,
       "chipBonus": 0,
       "total": 18
     },
     {
       "name": "Boys",
-      "played": 14,
+      "played": 15,
       "won": 6,
       "draw": 0,
-      "lost": 8,
+      "lost": 9,
       "matchPts": 18,
       "chipBonus": 0,
       "total": 18
-    },
-    {
-      "name": "Black Tech",
-      "played": 14,
-      "won": 5,
-      "draw": 0,
-      "lost": 9,
-      "matchPts": 15,
-      "chipBonus": 0,
-      "total": 15
     }
   ]
 }
